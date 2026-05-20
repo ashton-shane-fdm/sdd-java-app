@@ -26,3 +26,4 @@ Use Maven to build the WAR:
 Expected artifact:
 
 - `target/sdd-benefits-java-webapp-1.0.0.war`
+# sdd-java-app
